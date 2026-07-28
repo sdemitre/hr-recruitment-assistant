@@ -128,7 +128,9 @@ Storage key: `manhattan-symptom-reports-v1`
 
 ## Product docs
 
-See [`PRD.md`](./PRD.md) for goals, users, scope, and planned enhancements (server persistence, real ZIP boundaries, export, richer analytics).
+See [`PRD.md`](./PRD.md) for goals, users, scope, acceptance criteria, and planned enhancements (server persistence, real ZIP boundaries, export, richer analytics).
+
+A fuller delivery draft also lives in this workspace at [`docs/symptom-reporting-nyc-PRD.md`](./symptom-reporting-nyc-PRD.md) for paste into `Manhattan-Sentinel/PRD.md`.
 
 ## Disclaimer
 
